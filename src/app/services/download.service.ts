@@ -6,7 +6,7 @@ import * as JSZip from 'jszip';
   providedIn: 'root'
 })
 export class DownloadService {
-  private apiUrl = 'http://localhost:3000/api';
+  private apiUrl = 'https://mediagrab-backend-0lrb.onrender.com/api';
 
   constructor(private http: HttpClient) { }
 

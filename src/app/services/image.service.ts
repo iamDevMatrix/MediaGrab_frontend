@@ -8,7 +8,7 @@ import { ExtractedImage } from '../models/image.model';
   providedIn: 'root'
 })
 export class ImageService {
-  private apiUrl = 'http://localhost:3000/api'; // In production, provide via environment
+  private apiUrl = 'https://mediagrab-backend-0lrb.onrender.com/api'; // In production, provide via environment
 
   constructor(private http: HttpClient) { }
 
